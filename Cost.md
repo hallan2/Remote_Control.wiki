@@ -12,3 +12,5 @@ Wiring: ~$0
 IR Receiver: TSOP38238 $1.95
 
 Microcontroller:$21
+
+Approximate Total Cost: $24.08-$24.98
